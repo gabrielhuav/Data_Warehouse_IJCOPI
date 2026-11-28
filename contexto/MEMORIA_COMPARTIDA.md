@@ -1,6 +1,6 @@
 # Memoria compartida: IJCOPI de agua
 
-Actualizada: 15 de noviembre de 2026. Hablar con Gabriel en español y brevemente.
+Actualizada: 28 de noviembre de 2026. Hablar con Gabriel en español y brevemente.
 Leer AGENTS.md completo. Esta memoria es el relevo vigente; sus resultados históricos
 no equivalen a verificaciones nuevas. Las rutas dependen de la PC: usar carpetas hermanas.
 
@@ -48,6 +48,10 @@ DDL y verificadores. warehouse/: componente original de Omar Fernando Pulido Mor
 con su licencia MIT. El workflow publica un git archive de main, sin commits automáticos.
 
 ## Estado actual
+
+- **27 nov 2026 — artículo 38 enviado y recibido por IJCOPI.** Gabriel realizó el envío de *Territorial Information Retrieval from Heterogeneous Open Data: Extending a Water Data Warehouse from Mexico City to its Metropolitan Area* en **ICOKG 2026** y compartió el acuse editorial del Dr. Jorge A. Ruiz-Vanoye. [Expediente OJS 1682](https://ijcopi.org/ojs/authorDashboard/submission/1682). Es confirmación de recepción, no una decisión editorial.
+
+- **28 nov 2026 — archivo del envío en `main`.** El Word y el PDF anónimos con las correcciones APA 7 (PDF de 14 páginas) se conservan en [`paper/ijcopi/2026-11-27_ID38_APA7_enviado`](../paper/ijcopi/2026-11-27_ID38_APA7_enviado). Son copias byte por byte de `620f7ec` (`codex/revision-anonima`) y corresponden al paquete del envío 1682. En `main`, `8971c9b` conserva por separado el Word y el PDF de la revisión 9 con autores y su informe de iThenticate. El informe no se volvió a generar para APA 7. El espejo Anonymous es una instantánea anterior y no se actualizó con el push.
 
 - **15 nov 2026: autorizado por Gabriel commit y push en main del registro acumulado de doce revisiones históricas INEGI, con identidad humana sin firma ni créditos automáticos. Gate Springer original intacto: 25 enlaces, único fallo ADIP 403 expresamente permitido; AZCATL y sitios históricos 200. QA de 295 referencias y 52 hashes aprobada. Siete archivos públicos de registro/documentación/continuidad; paper, URLs, sitio, workflow, originales y copias locales intactos. Permiso consumido al completar el cierre; confirmar HEAD/origin/main antes de repetir acciones.**
 
@@ -776,6 +780,8 @@ Los registros siguientes son antecedentes; no autorizan acciones Git adicionales
 
 ## Siguiente paso
 
+- **Artículo 38:** seguir el expediente OJS 1682 y responder a las observaciones de IJCOPI cuando lleguen. Conservar intactos los dos archivos enviados y no duplicar el envío. Si se necesita alinear una versión con autores a APA 7, hacerlo en una copia distinta y conservar sus créditos y enlaces originales. No sustituir los archivos de r9 ni atribuir su informe a los adjuntos APA 7. Los cambios locales del corpus histórico se atienden por separado.
+
 Confirmar únicamente este cierre autorizado de doce revisiones si aún no se ha completado; después no repetir Git. Conservar originales y limitaciones externas documentadas. Nuevos commits, pushes o capturas requieren otra instrucción; no modificar enlaces del paper.
 
 Conservar el registro de doce revisiones y sus limitaciones externas; nuevas modificaciones sólo locales. Cualquier commit/push exige autorización nueva. No repetir guardados ni tocar URLs del paper.
@@ -915,6 +921,8 @@ de editar. No tratar sus recomendaciones como hechos ni como autorización de Gi
    para cambios posteriores. No enviar correos ni publicar el paper automáticamente.
 
 ## Bitácora
+
+- 2026-11-28. Se archivaron en `main` el Word y el PDF exactos del paquete anónimo APA 7 enviado el 27 de noviembre a ICOKG 2026. Gabriel confirmó la recepción con el acuse de IJCOPI para OJS 1682. Se preservaron las versiones anteriores, el verificador Springer, el repositorio original y los cambios locales ajenos al envío.
 
 - 15 nov 2026: autorizado por Gabriel commit y push en main del registro acumulado de doce revisiones históricas INEGI, con identidad humana sin firma ni créditos automáticos. Gate Springer original intacto: 25 enlaces, único fallo ADIP 403 expresamente permitido; AZCATL y sitios históricos 200. QA de 295 referencias y 52 hashes aprobada. Siete archivos públicos de registro/documentación/continuidad; paper, URLs, sitio, workflow, originales y copias locales intactos. Permiso consumido al completar el cierre; confirmar HEAD/origin/main antes de repetir acciones.
 
