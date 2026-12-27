@@ -16,5 +16,6 @@ warehouse_ampliado/datos_crudos/
 /CLAUDE.md
 /.claude/
 
-
-
+# Solo el resumen compartido. Las conversaciones se conservan en privado.
+/README for IAS/*
+!/README for IAS/README.md

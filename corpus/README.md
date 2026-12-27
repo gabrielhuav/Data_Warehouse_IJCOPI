@@ -245,3 +245,10 @@ Two further sequential checks on 15 November 2026 selected Marco dated
 25 May 2021 (presentation readable, map blank after closing it and waiting
 again). The historical report now records twelve selected reviews, with no
 functional replacement recovered. No new pages were saved or inputs replaced.
+
+Two additional sequential checks on 15 November 2026 selected Marco dated
+18 January 2024 (redirects to the 17 February generic catalogue) and DENUE
+dated 25 June 2024 (presentation readable, map still blank after closing it
+and waiting). Fourteen selected reviews are recorded. The two external
+components remain unresolved, while all 65 scientific input files are preserved
+locally. No new pages were saved or scientific inputs changed.

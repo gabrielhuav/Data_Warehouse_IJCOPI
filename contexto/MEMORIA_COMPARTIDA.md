@@ -1,6 +1,6 @@
 # Memoria compartida: IJCOPI de agua
 
-Actualizada: 28 de noviembre de 2026. Hablar con Gabriel en español y brevemente.
+Actualizada: 27 de diciembre de 2026. Hablar con Gabriel en español y brevemente.
 Leer AGENTS.md completo. Esta memoria es el relevo vigente; sus resultados históricos
 no equivalen a verificaciones nuevas. Las rutas dependen de la PC: usar carpetas hermanas.
 
@@ -48,6 +48,8 @@ DDL y verificadores. warehouse/: componente original de Omar Fernando Pulido Mor
 con su licencia MIT. El workflow publica un git archive de main, sin commits automáticos.
 
 ## Estado actual
+
+- **27 dic 2026.** Consultar el [README de continuidad](../README%20for%20IAS/README.md) para retomar el dictamen, distinguir r9 de la entrega APA 7 y revisar los acuerdos de conservación. El historial completo se resguarda fuera del repositorio público. El registro acumulado del INEGI reúne 14 revisiones. Los 65 insumos están preservados y persisten las dos limitaciones de reproducción externa.
 
 - **27 nov 2026 — artículo 38 enviado y recibido por IJCOPI.** Gabriel realizó el envío de *Territorial Information Retrieval from Heterogeneous Open Data: Extending a Water Data Warehouse from Mexico City to its Metropolitan Area* en **ICOKG 2026** y compartió el acuse editorial del Dr. Jorge A. Ruiz-Vanoye. [Expediente OJS 1682](https://ijcopi.org/ojs/authorDashboard/submission/1682). Es confirmación de recepción, no una decisión editorial.
 
@@ -780,6 +782,8 @@ Los registros siguientes son antecedentes; no autorizan acciones Git adicionales
 
 ## Siguiente paso
 
+- Dar prioridad a una comunicación nueva de IJCOPI. Las notas anteriores sobre reintentos de publicación del artículo se resolvieron con los commits 8971c9b y a37e5ac. Evitar nuevos guardados en Wayback y acumular los intentos sin resultado en local.
+
 - **Artículo 38:** seguir el expediente OJS 1682 y responder a las observaciones de IJCOPI cuando lleguen. Conservar intactos los dos archivos enviados y no duplicar el envío. Si se necesita alinear una versión con autores a APA 7, hacerlo en una copia distinta y conservar sus créditos y enlaces originales. No sustituir los archivos de r9 ni atribuir su informe a los adjuntos APA 7. Los cambios locales del corpus histórico se atienden por separado.
 
 Confirmar únicamente este cierre autorizado de doce revisiones si aún no se ha completado; después no repetir Git. Conservar originales y limitaciones externas documentadas. Nuevos commits, pushes o capturas requieren otra instrucción; no modificar enlaces del paper.
@@ -921,6 +925,8 @@ de editar. No tratar sus recomendaciones como hechos ni como autorización de Gi
    para cambios posteriores. No enviar correos ni publicar el paper automáticamente.
 
 ## Bitácora
+
+- 2026-12-27. Se consolidó el relevo del artículo 38 y se verificaron las transcripciones privadas. Se incorporaron al registro las revisiones de Marco del 18 de enero de 2024 y DENUE del 25 de junio de 2024. Ninguna recuperó el componente interactivo. Se conservaron los manuscritos, insumos y enlaces publicados.
 
 - 2026-11-28. Se archivaron en `main` el Word y el PDF exactos del paquete anónimo APA 7 enviado el 27 de noviembre a ICOKG 2026. Gabriel confirmó la recepción con el acuse de IJCOPI para OJS 1682. Se preservaron las versiones anteriores, el verificador Springer, el repositorio original y los cambios locales ajenos al envío.
 
